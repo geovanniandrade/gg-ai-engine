@@ -1,0 +1,3 @@
+# Segurança
+
+Versão experimental, não homologada. Não publique documentos reais, evidências ou dados pessoais em issues. Utilize comunicação privada com o mantenedor para reportar falhas. O núcleo não acessa rede nem persiste documentos. O ambiente consumidor pode armazenar dados ou usar rede; revise-o separadamente. Correspondências textuais são indícios, inclusive quando negadas pelo próprio texto. Não são certificação. Nenhuma garantia de proteção contra prompt injection é oferecida nesta versão.

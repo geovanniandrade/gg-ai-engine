@@ -1,0 +1,1 @@
+import {analyze} from '../src/index.mjs';console.log(JSON.stringify(analyze('A concessão de acesso exige aprovação do gestor.\nA revogação de acesso ocorre após desligamento.\nA revisão de acessos é trimestral.'),null,2));
