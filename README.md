@@ -12,7 +12,7 @@
 
 ## Sobre
 
-Núcleo reutilizável para análise documental assistida, com foco em privacidade e evidências verificáveis. Versão 0.1.1 experimental: triagem por regras de cinco critérios de gestão de acessos. Não é um modelo de IA e ainda não executa inferência. Integração WebLLM e Ollama planejada, sem código de terceiros incorporado.
+Núcleo reutilizável para análise documental assistida, com foco em privacidade e evidências verificáveis. Versão 0.2.0 experimental: 33 critérios de triagem em 15 categorias, classificação sugerida e confirmação humana. Referências iniciais não representam mapeamento integral dos frameworks. O validador de respostas de modelos continua limitado aos cinco critérios originais. Não é um modelo de IA e ainda não executa inferência. Integração WebLLM e Ollama planejada, sem código de terceiros incorporado.
 
 ## Funcionalidades
 

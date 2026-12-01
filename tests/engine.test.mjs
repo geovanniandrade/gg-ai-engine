@@ -22,3 +22,8 @@ test('contradição em outra linha',()=>assert.equal(analyze(valid+'\nA concess�
 test('resposta válida completa',()=>assert.equal(validateModelResult(valid,full({status:'indicio',evidence:[{quote:valid,line:1}]}))[0].status,'indicio'));
 test('ausência declarada contradiz texto',()=>assert.equal(validateModelResult(valid,full())[0].status,'incerto'));
 test('limite de evidências',()=>assert.throws(()=>validateModelResult(valid,full({evidence:Array(4).fill({quote:valid,line:1})}))));
+
+test('catálogo ampliado',async()=>{const {categories,criteriaFor}=await import('../src/index.mjs');assert.equal(categories.length,15);assert.equal(categories.reduce((n,c)=>n+criteriaFor(c).length,0),33)});
+test('categoria backup',()=>{const r=analyze('O backup possui frequência diária. O backup passa por teste de restauração.','Backup e recuperação');assert.equal(r.results.length,2);assert.equal(r.matchRate,100)});
+test('classificação fora do escopo',async()=>{const {classify}=await import('../src/index.mjs');assert.equal(classify('Proposta de divisão de responsabilidades da equipe.').suggestion,null)});
+test('classificação por título',async()=>{const {classify}=await import('../src/index.mjs');assert.equal(classify('Política de Gestão de Acessos\n'+valid).suggestion,'Controle de acesso')});
