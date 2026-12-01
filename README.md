@@ -6,17 +6,21 @@
 
 [![REPO](https://img.shields.io/badge/REPO-18181B?style=for-the-badge&logo=github)](https://github.com/geovanniandrade/gg-ai-engine) [![POLICY INTELLIGENCE](https://img.shields.io/badge/POLICY%20INTELLIGENCE-2563EB?style=for-the-badge)](https://github.com/geovanniandrade/gg-policy-intelligence)
 
+[![Testes](https://github.com/geovanniandrade/gg-ai-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/geovanniandrade/gg-ai-engine/actions/workflows/tests.yml)
+
 </div>
 
 ## Sobre
 
-Núcleo reutilizável para análise documental assistida, com foco em privacidade e evidências verificáveis. Versão 0.1.0 experimental: triagem por regras de cinco critérios de gestão de acessos. Não é um modelo de IA e ainda não executa inferência. Integração WebLLM e Ollama planejada, sem código de terceiros incorporado.
+Núcleo reutilizável para análise documental assistida, com foco em privacidade e evidências verificáveis. Versão 0.1.1 experimental: triagem por regras de cinco critérios de gestão de acessos. Não é um modelo de IA e ainda não executa inferência. Integração WebLLM e Ollama planejada, sem código de terceiros incorporado.
 
 ## Funcionalidades
 
 - Triagem textual local, sem dependências externas.
 - Evidências literais com número da linha.
-- Validação estrutural de futuras respostas de modelos.
+- Validação estrutural completa de futuras respostas de modelos e relevância textual das evidências.
+- Sinalização conservadora de negações, ambiguidades e contradições textuais.
+- Testes de regressão automatizados no GitHub Actions.
 - Manifesto de modelos vazio por padrão.
 - Revisão humana obrigatória; taxa de correspondência não é nota de conformidade.
 
